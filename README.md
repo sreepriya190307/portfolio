@@ -28,19 +28,15 @@ The goal of this portfolio is to present my work in a clean, simple, and profess
 
 ## 📸 Screenshots
 
-### 🏠 Home Page
-![Home Page](screenshots/home.png)
+<img width="1920" height="808" alt="Image" src="https://github.com/user-attachments/assets/bbe8a758-f338-4342-a565-f83ede42f725" />
 
-### 🛠️ Skills Section
-![Skills Section](screenshots/skills.png)
+<img width="1920" height="574" alt="Image" src="https://github.com/user-attachments/assets/39285fdf-504a-45b2-9a77-4c2a6e39a685" />
 
-### 💼 Projects Section
-![Projects Section](screenshots/projects.png)
+<img width="1920" height="680" alt="Image" src="https://github.com/user-attachments/assets/892e98f7-5f13-4aa1-874a-1a30100988a3" />
 
-### 📬 Contact Section
-![Contact Section](screenshots/contact.png)
+<img width="1920" height="782" alt="Image" src="https://github.com/user-attachments/assets/2eca300b-b63e-4951-adb2-bf9cb27dd3da" />
 
-> 📌 Screenshots are taken from the latest version of the website.
+<img width="1920" height="438" alt="Image" src="https://github.com/user-attachments/assets/c471f530-db73-4515-9fdf-f78484a3a5a6" />
 
 ---
 
